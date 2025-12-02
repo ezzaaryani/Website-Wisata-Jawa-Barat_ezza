@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Explore Jawa Barat — Demo</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+  <div class="app-bg">
+    <main class="card-shell">
+
+      <header class="card-header">
+        <div class="brand">
+          <span class="brand-line1">Explore</span>
+          <span class="brand-line2">Jawa Barat</span>
+        </div>
+
+        <nav class="nav">
+          <a href="#" class="nav-link">Beranda</a>
+          <a href="#" class="nav-link">Destinasi</a>
+          <a href="#" class="nav-link">Tentang</a>
+          <a href="#" class="nav-link">Contact</a>
+        </nav>
+      </header>
+
+      <section id="hero" class="hero">
+        <div class="hero-image-wrap">
+          <img src="Pilihan Tempat Wisata Pangandaran.jpeg" class="hero-img" />
+        </div>
+
+        <div class="hero-content">
+          <h1 class="hero-title">Temukan Keindahan<br />Alam di Jawa Barat</h1>
+          <p class="hero-sub">Nikmati pesona Pantai Pangandaran & Kawah Putih Ciwidey.</p>
+          <button id="show-destinations" class="btn-primary">Lihat Destinasi</button>
+        </div>
+      </section>
+
+      <section id="about" class="detail hidden">
+        <h2 class="detail-title">Tentang Jawa Barat</h2>
+
+        <div class="detail-box">
+          <div class="detail-left">
+            <h3 class="detail-tag blue-tag">Informasi Umum</h3>
+            <p>
+              Jawa Barat merupakan provinsi di Indonesia yang terkenal dengan keindahan alam, budaya, kuliner,
+              serta ragam destinasi wisata unggulan. Mulai dari pesisir pantai selatan hingga pegunungan Bandung,
+              Jawa Barat menawarkan perjalanan wisata yang lengkap.
+            </p>
+            <button class="back-to-home">← Kembali</button>
+          </div>
+
+          <div class="detail-right">
+            <img src="Pilihan Tempat Wisata Pangandaran.jpeg" class="detail-img">
+          </div>
+        </div>
+      </section>
+
+      <section id="destinations" class="destinations hidden">
+        <h2 class="dest-heading">Destinasi Wisata</h2>
+
+        <div class="search-row">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24">
+              <path d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15z"
+                stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" />
+            </svg>
+            <input id="search" type="search" placeholder="Cari destinasi..." />
+          </div>
+        </div>
+
+        <div class="cards">
+
+          <article class="card">
+            <div class="card-thumb"><img src="galeri 1.jpeg"></div>
+            <div class="card-body">
+              <h3 class="card-title">Pantai Pangandaran</h3>
+              <p class="meta">Kabupaten Pangandaran, Jawa Barat</p>
+              <div class="rating">★★★★☆</div>
+              <button class="btn-secondary">Jelajahi</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb"><img src="galeri 2.jpeg"></div>
+            <div class="card-body">
+              <h3 class="card-title">Kawah Putih</h3>
+              <p class="meta">Ciwidey, Bandung</p>
+              <div class="rating">★★★★★</div>
+              <button class="btn-secondary">Jelajahi</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb"><img src="galeri 3 tangkuban prau.jpeg"></div>
+            <div class="card-body">
+              <h3 class="card-title">Tangkuban Perahu</h3>
+              <p class="meta">Lembang, Bandung Barat</p>
+              <div class="rating">★★★★☆</div>
+              <button class="btn-secondary">Jelajahi</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb"><img src="galeri 4 curug cikaso.jpeg"></div>
+            <div class="card-body">
+              <h3 class="card-title">Curug Cikaso</h3>
+              <p class="meta">Sukabumi, Jawa Barat</p>
+              <div class="rating">★★★★★</div>
+              <button class="btn-secondary">Jelajahi</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb"><img src="galeri 5 Museum Gedung Sate.jpg"></div>
+            <div class="card-body">
+              <h3 class="card-title">Museum Gedung Sate</h3>
+              <p class="meta">Bandung</p>
+              <div class="rating">★★★★☆</div>
+              <button class="btn-secondary">Jelajahi</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb"><img src="galeri 6 taman safari bogor.jpg"></div>
+            <div class="card-body">
+              <h3 class="card-title">Taman Safari</h3>
+              <p class="meta">Bogor</p>
+              <div class="rating">★★★★★</div>
+              <button class="btn-secondary">Jelajahi</button>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="dest-footer">
+          <button id="back-to-hero" class="btn-link">← Kembali</button>
+        </div>
+      </section>
+
+      <section id="detail-pangandaran" class="detail hidden">
+        <h2 class="detail-title">Pantai Pangandaran</h2>
+        <div class="detail-box">
+          <div class="detail-left">
+            <h3 class="detail-tag blue-tag">Pantai Pangandaran</h3>
+            <p>Pantai Pangandaran adalah destinasi wisata bahari populer di Jawa Barat yang terkenal dengan keindahan alamnya, yaitu pasir putih dan pasir hitam, serta matahari terbenam yang indah. Pengunjung dapat melakukan berbagai aktivitas seperti berenang, snorkeling, menyelam, memancing, dan bersepeda di tepi pantai. Pantai ini juga dilengkapi dengan beragam fasilitas dan akomodasi, serta kuliner khas, seperti hidangan laut segar.</p>
+            <button class="back-to-dest">← Kembali</button>
+          </div>
+          <div class="detail-right">
+            <img src="galeri 1.jpeg" class="detail-img">
+          </div>
+        </div>
+      </section>
+
+      <section id="detail-kawah" class="detail hidden">
+        <h2 class="detail-title">Kawah Putih</h2>
+        <div class="detail-box">
+          <div class="detail-left">
+            <h3 class="detail-tag blue-tag">Kawah Putih</h3>
+            <p>Kawah Putih Ciwidey adalah sebuah danau vulkanik yang terbentuk dari letusan Gunung Patuha, berlokasi di kaki gunung tersebut, dan menjadi salah satu destinasi wisata alam paling populer di Bandung, Jawa Barat. Daya tarik utamanya adalah warna airnya yang unik, yaitu putih kehijauan, dan dikelilingi oleh hutan yang rimbun.</p>
+            <button class="back-to-dest">← Kembali</button>
+          </div>
+          <div class="detail-right"><img src="galeri 2.jpeg" class="detail-img"></div>
+        </div>
+      </section>
+
+      <section id="detail-tangkuban" class="detail hidden">
+        <h2 class="detail-title">Tangkuban Perahu</h2>
+        <div class="detail-box">
+          <div class="detail-left">
+            <h3 class="detail-tag blue-tag">Gunung Tangkuban Perahu</h3>
+            <p>Gunung Tangkuban Perahu adalah gunung berapi aktif di Jawa Barat, Indonesia, yang menjadi tujuan wisata populer karena pemandangan dan sejarahnya. Terletak sekitar 20 km utara Bandung, gunung ini terkenal dengan legenda Sangkuriang yang menceritakan asal-usulnya dan memiliki beberapa kawah seperti Kawah Ratu dan Kawah Upas. Selain keindahan alam dan kesejukan udaranya, kawasan ini juga memiliki nilai edukasi dan sejarah geologi, menjadi sisa dari Gunung Sunda purba.</p>
+            <button class="back-to-dest">← Kembali</button>
+          </div>
+          <div class="detail-right"><img src="galeri 3 tangkuban prau.jpeg" class="detail-img"></div>
+        </div>
+      </section>
+
+      <section id="detail-cikaso" class="detail hidden">
+        <h2 class="detail-title">Curug Cikaso</h2>
+        <div class="detail-box">
+          <div class="detail-left">
+            <h3 class="detail-tag blue-tag">Curug Cikaso</h3>
+            <p>Curug Cikaso adalah air terjun di Sukabumi, Jawa Barat, yang juga dikenal sebagai Curug Luhur, terletak di Desa Cibitung, Kecamatan Surade. Air terjun ini memiliki lebar sekitar \(100\) meter, tinggi sekitar \(30\) meter, dan terdiri dari tiga aliran: Curug Asepan (kiri), Curug Meong (tengah), dan Curug Aki (kanan). Pengunjung dapat mencapai lokasi dengan naik perahu motor atau berjalan kaki menyusuri sawah.</p>
+            <button class="back-to-dest">← Kembali</button>
+          </div>
+          <div class="detail-right"><img src="galeri 4 curug cikaso.jpeg" class="detail-img"></div>
+        </div>
+      </section>
+
+      <section id="detail-gedungsate" class="detail hidden">
+        <h2 class="detail-title">Museum Gedung Sate</h2>
+        <div class="detail-box">
+          <div class="detail-left">
+            <h3 class="detail-tag blue-tag">Museum Gedung Sate</h3>
+            <p>Museum Gedung Sate adalah sebuah museum di Bandung yang didirikan sebagai pusat edukasi, informasi, dan pelestarian sejarah pembangunan Gedung Sate serta dinamika pemerintahan di Jawa Barat. Museum ini bukan hanya menyajikan sejarah melalui diorama dan audio visual interaktif, tetapi juga menawarkan pengalaman wisata sejarah yang menarik dan dilengkapi dengan kafe serta area untuk berfoto.</p>
+            <button class="back-to-dest">← Kembali</button>
+          </div>
+          <div class="detail-right"><img src="galeri 5 Museum Gedung Sate.jpg" class="detail-img"></div>
+        </div>
+      </section>
+
+      <section id="detail-safari" class="detail hidden">
+        <h2 class="detail-title">Taman Safari</h2>
+        <div class="detail-box">
+          <div class="detail-left">
+            <h3 class="detail-tag blue-tag">Taman Safari Bogor</h3>
+            <p>Taman Safari Bogor adalah destinasi wisata keluarga yang berlokasi di Puncak, Bogor, yang menawarkan pengalaman melihat satwa liar dari berbagai belahan dunia secara langsung di habitat alaminya. Pengunjung dapat menikmati berbagai aktivitas seperti safari drive-through, pertunjukan satwa, wahana permainan, hingga fasilitas edukasi seperti Istana Panda dan Baby Zoo.</p>
+            <button class="back-to-dest">← Kembali</button>
+          </div>
+          <div class="detail-right"><img src="galeri 6 taman safari bogor.jpg" class="detail-img"></div>
+        </div>
+      </section>
+
+      <section id="contact" class="detail hidden">
+        <h2 class="detail-title">Contact Kami</h2>
+
+        <div class="contact-box">
+          <div class="contact-info">
+            <p><b>📍 Alamat :</b> Jalan Melati No.10, Bandung Jawa Barat</p>
+            <p><b>📞 Telepon :</b> 085852718738</p>
+            <p><b>📧 Email :</b> info@explore-jawabarat.com</p>
+            <p><b>📸 Instagram :</b> @ezzafhmh_a</p>
+          </div>
+
+          <h3 class="form-title">Kritik & Saran</h3>
+
+          <form id="contactForm" class="contact-form">
+            <label>Nama Pengguna</label>
+            <input type="text" id="nama" required>
+
+            <label>Email</label>
+            <input type="email" id="email" required>
+
+            <label>Pesan atau Saran</label>
+            <textarea id="pesan" required></textarea>
+
+            <button type="submit" class="btn-primary">Kirim</button>
+          </form>
+
+          <button id="back-contact" class="btn-link">← Kembali</button>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-content">
+
+          <div class="footer-section">
+            <h3>Explore Jawa Barat</h3>
+            <p>Platform informasi wisata terbaik untuk menjelajahi keindahan alam, budaya, dan destinasi unggulan di Jawa Barat.</p>
+          </div>
+
+          <div class="footer-section">
+            <h3>Navigasi</h3>
+            <ul>
+              <li><a href="#" class="footer-link">Beranda</a></li>
+              <li><a href="#" class="footer-link navDest">Destinasi</a></li>
+              <li><a href="#" class="footer-link navAbout">Tentang</a></li>
+              <li><a href="#" class="footer-link navContact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h3>Contact</h3>
+            <p>📍 Bandung, Jawa Barat</p>
+            <p>📞 085852718738</p>
+            <p>📧 info@explore-jawabarat.com</p>
+          </div>
+
+        </div>
+
+        <div class="footer-bottom">
+          © 2025 Explore Jawa Barat — All Rights Reserved
+        </div>
+      </footer>
+
+
+    </main>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+
+      const hero = document.getElementById("hero");
+      const dest = document.getElementById("destinations");
+      const about = document.getElementById("about");
+      const contact = document.getElementById("contact");
+
+      const btnShow = document.getElementById("show-destinations");
+      const btnBack = document.getElementById("back-to-hero");
+
+      const navLinks = document.querySelectorAll(".nav-link");
+      const navHome = navLinks[0];
+      const navDest = navLinks[1];
+      const navAbout = navLinks[2];
+      const navContact = navLinks[3];
+
+      const search = document.getElementById("search");
+      const cards = Array.from(document.querySelectorAll(".card"));
+
+      const detail = {
+        pangan: document.getElementById("detail-pangandaran"),
+        kawah: document.getElementById("detail-kawah"),
+        tangkuban: document.getElementById("detail-tangkuban"),
+        cikaso: document.getElementById("detail-cikaso"),
+        sate: document.getElementById("detail-gedungsate"),
+        safari: document.getElementById("detail-safari"),
+      };
+
+      const detailButtons = document.querySelectorAll(".btn-secondary");
+      const backDetail = document.querySelectorAll(".back-to-dest");
+      const backToHomeAbout = document.querySelector(".back-to-home");
+
+      function showSection(hide, show) {
+        hide.classList.add("hidden");
+        show.classList.remove("hidden");
+      }
+
+      navHome.addEventListener("click", e => {
+        e.preventDefault();
+        hero.classList.remove("hidden");
+        dest.classList.add("hidden");
+        about.classList.add("hidden");
+        contact.classList.add("hidden");
+      });
+
+      navDest.addEventListener("click", e => {
+        e.preventDefault();
+        hero.classList.add("hidden");
+        about.classList.add("hidden");
+        contact.classList.add("hidden");
+        dest.classList.remove("hidden");
+      });
+
+      navAbout.addEventListener("click", e => {
+        e.preventDefault();
+        hero.classList.add("hidden");
+        dest.classList.add("hidden");
+        contact.classList.add("hidden");
+        about.classList.remove("hidden");
+      });
+
+      navContact.addEventListener("click", e => {
+        e.preventDefault();
+        hero.classList.add("hidden");
+        dest.classList.add("hidden");
+        about.classList.add("hidden");
+        contact.classList.remove("hidden");
+      });
+
+      document.querySelectorAll(".footer-link.navDest").forEach(el =>
+  el.addEventListener("click", e => {
+    e.preventDefault();
+    hero.classList.add("hidden");
+    about.classList.add("hidden");
+    contact.classList.add("hidden");
+    dest.classList.remove("hidden");
+  })
+);
+
+document.querySelectorAll(".footer-link.navAbout").forEach(el =>
+  el.addEventListener("click", e => {
+    e.preventDefault();
+    hero.classList.add("hidden");
+    dest.classList.add("hidden");
+    contact.classList.add("hidden");
+    about.classList.remove("hidden");
+  })
+);
+
+document.querySelectorAll(".footer-link.navContact").forEach(el =>
+  el.addEventListener("click", e => {
+    e.preventDefault();
+    hero.classList.add("hidden");
+    dest.classList.add("hidden");
+    about.classList.add("hidden");
+    contact.classList.remove("hidden");
+  })
+);
+
+      btnShow.addEventListener("click", () => {
+        hero.classList.add("hidden");
+        dest.classList.remove("hidden");
+      });
+
+      btnBack.addEventListener("click", () => {
+        dest.classList.add("hidden");
+        hero.classList.remove("hidden");
+      });
+
+      search.addEventListener("input", () => {
+        const key = search.value.toLowerCase();
+        cards.forEach(card => {
+          const title = card.querySelector(".card-title").textContent.toLowerCase();
+          card.style.display = title.includes(key) ? "block" : "none";
+        });
+      });
+
+      detailButtons.forEach((btn, index) => {
+        btn.addEventListener("click", () => {
+          dest.classList.add("hidden");
+          Object.values(detail)[index].classList.remove("hidden");
+        });
+      });
+
+      backDetail.forEach(btn => {
+        btn.addEventListener("click", () => {
+          Object.values(detail).forEach(d => d.classList.add("hidden"));
+          dest.classList.remove("hidden");
+        });
+      });
+
+      backToHomeAbout.addEventListener("click", () => {
+        about.classList.add("hidden");
+        hero.classList.remove("hidden");
+      });
+
+      const form = document.getElementById("contactForm");
+
+      form.addEventListener("submit", e => {
+        e.preventDefault();
+
+        const data = {
+          nama: document.getElementById("nama").value,
+          email: document.getElementById("email").value,
+          pesan: document.getElementById("pesan").value
+        };
+
+        sessionStorage.setItem("kritikSaran", JSON.stringify(data));
+
+        alert("Terima kasih atas saran Anda!");
+
+        form.reset();
+      });
+
+      document.getElementById("back-contact").addEventListener("click", () => {
+        contact.classList.add("hidden");
+        hero.classList.remove("hidden");
+      });
+
+    });
+  </script>
+
+</body>
+</html>
